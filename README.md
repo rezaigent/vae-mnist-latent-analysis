@@ -38,19 +38,19 @@
 ![Morphing Digits](https://github.com/rezaigent/vae-mnist-latent-analysis/blob/main/morphing_digits.gif)
 
 ### فضای نهفته ۲ بعدی و مراکز کلاس‌ها
-![VAE 2D Latent Space](images/latent_space.png)
+![VAE 2D Latent Space](https://github.com/rezaigent/vae-mnist-latent-analysis/blob/main/latent_space.png)
 
 ### شبکه تولیدی فضای نهفته
-![Latent Space Manifold](images/latent_grid.png)
+![Latent Space Manifold](https://github.com/rezaigent/vae-mnist-latent-analysis/blob/main/latent_grid.png)
 
 ### مقایسه PCA و t-SNE روی فضای نهفته
-![PCA vs t-SNE on Latent Space](images/pca_tsne_latent.png)
+![PCA vs t-SNE on Latent Space](https://github.com/rezaigent/vae-mnist-latent-analysis/blob/main/pca_tsne_latent.png)
 
 ### ماتریس فاصله اقلیدسی بین مراکز کلاس‌ها
-![Pairwise Distance Matrix](images/distance_matrix.png)
+![Pairwise Distance Matrix](https://github.com/rezaigent/vae-mnist-latent-analysis/blob/main/distance_matrix.png)
 
 ### درون‌یابی بین رقم ۰ و ۱
-![Latent Space Interpolation](images/interpolation.png)
+![Latent Space Interpolation](https://github.com/rezaigent/vae-mnist-latent-analysis/blob/main/interpolation.png)
 
 ## برداشت‌ها و محدودیت‌ها
 * فشرده‌سازی تصاویر ۲۸×۲۸ به فضای نهفته ۲ بعدی باعث می‌شود برخی دست‌خط‌ها هم‌پوشانی داشته باشند، در حالی که مرزهای محلی در `t-SNE` نسبت به `PCA` خواناتر دیده می‌شوند.

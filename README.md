@@ -35,7 +35,7 @@
 
 ## خروجی‌های بصری
 ### انیمیشن تغییر شکل ارقام
-![Morphing Digits](images/morphing_digits.gif)
+![Morphing Digits](https://github.com/rezaigent/vae-mnist-latent-analysis/blob/main/morphing_digits.gif)
 
 ### فضای نهفته ۲ بعدی و مراکز کلاس‌ها
 ![VAE 2D Latent Space](images/latent_space.png)
